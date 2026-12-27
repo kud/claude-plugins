@@ -101,13 +101,6 @@
       "category": "entertainment"
     },
     {
-      "name": "getstream-feeds",
-      "version": "1.0.0",
-      "description": "Debug and inspect GetStream feed subscriptions and activities from Claude — check who follows what, inspect activity fan-out, and repair missing notifications.",
-      "source": "./plugins/getstream-feeds",
-      "category": "development"
-    },
-    {
       "name": "lastfm",
       "version": "1.0.0",
       "description": "Discover artists, albums and tracks on Last.fm, and browse scrobble history, top charts, and personal listening stats.",
